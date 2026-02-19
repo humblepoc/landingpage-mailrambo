@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MailRambo — Deliverability Intelligence for Ad Agencies</title>
+  <meta name="description" content="Stop wasting ad spend on dead emails. MailRambo validates, grades, and audits every lead before your campaign launches.">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Supabase CDN (for waitlist) -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎯</text></svg>">
+</head>
+<body>
+
+  <!-- ======== Navigation ======== -->
+  <nav class="nav">
+    <div class="container">
+      <a href="#" class="nav-logo">
+        <span class="logo-icon">⚡</span>
+        MailRambo
+      </a>
+      <ul class="nav-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#how-it-works">How It Works</a></li>
+        <li><a href="#intelligence">Intelligence</a></li>
+        <li><a href="#grading">Lead Grading</a></li>
+        <li><a href="#roi">ROI</a></li>
+        <li><a href="#waitlist" class="nav-cta">Join Waitlist</a></li>
+      </ul>
+      <button class="mobile-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ======== Hero ======== -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <span class="hero-badge">🚀 Now accepting early access signups</span>
+      <h1 class="hero-title">
+        Stop Burning Ad Spend on<br>
+        <span class="text-gradient">Dead Emails</span>
+      </h1>
+      <p class="hero-subtitle">
+        MailRambo validates, grades, and audits every lead before your campaign launches.
+        Built for ad agencies that refuse to waste a single dollar.
+      </p>
+      <a href="#waitlist" class="hero-cta">
+        Join the Waitlist →
+      </a>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="hero-stat-value">$0.75</div>
+          <div class="hero-stat-label">Saved per avoided bounce</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-value">200+</div>
+          <div class="hero-stat-label">Bulk emails per scan</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-value">A→F</div>
+          <div class="hero-stat-label">Lead grading scale</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== Social Proof ======== -->
+  <section class="social-proof">
+    <div class="container">
+      <p>Trusted by forward-thinking agencies</p>
+      <div class="proof-logos">
+        <span>AGENCY ONE</span>
+        <span>GROWTHLAB</span>
+        <span>ADSCALE</span>
+        <span>LEADFORGE</span>
+        <span>MAILPEAK</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== Problem ======== -->
+  <section class="section" id="problem">
+    <div class="container text-center">
+      <span class="section-label">The Problem</span>
+      <h2 class="section-title">Your Campaigns Are Leaking Money</h2>
+      <p class="section-subtitle">Most agencies send to lists full of invalid, risky, and low-quality emails — destroying deliverability and burning budget.</p>
+
+      <div class="problem-grid">
+        <div class="problem-card fade-up">
+          <div class="problem-icon">💸</div>
+          <h3>Wasted Ad Spend</h3>
+          <p>Every bounced email costs you money. Bad lists mean campaigns go to spam or nowhere at all.</p>
+          <span class="problem-stat">~30% of lists contain invalid emails</span>
+        </div>
+        <div class="problem-card fade-up">
+          <div class="problem-icon">📉</div>
+          <h3>Destroyed Sender Reputation</h3>
+          <p>High bounce rates tank your domain reputation. Once flagged, recovery takes months.</p>
+          <span class="problem-stat">5%+ bounce rate = blacklist risk</span>
+        </div>
+        <div class="problem-card fade-up">
+          <div class="problem-icon">🔍</div>
+          <h3>Zero Lead Intelligence</h3>
+          <p>You're sending blind — no idea which leads are corporate vs. disposable, real vs. fake.</p>
+          <span class="problem-stat">No insight = no optimization</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== Features ======== -->
+  <section class="section" id="features">
+    <div class="container text-center">
+      <span class="section-label">Features</span>
+      <h2 class="section-title">Everything You Need to <span class="text-gradient">Protect Your Campaigns</span></h2>
+      <p class="section-subtitle">Six layers of intelligence between your ad spend and a wasted send.</p>
+
+      <div class="features-grid">
+        <div class="feature-card fade-up">
+          <div class="feature-icon">✉️</div>
+          <h3>Email Validation</h3>
+          <p>Real-time MX, SMTP, and syntax verification. Single or bulk — up to 200 emails at once.</p>
+        </div>
+        <div class="feature-card fade-up">
+          <div class="feature-icon">🏆</div>
+          <h3>Lead Grading (A→F)</h3>
+          <p>Every email gets scored. Corporate emails rank higher. Disposable and risky addresses get flagged.</p>
+        </div>
+        <div class="feature-card fade-up">
+          <div class="feature-icon">🛡️</div>
+          <h3>Deliverability Audit</h3>
+          <p>Full SPF, DMARC, and DKIM analysis for any domain. Know if your emails will actually land.</p>
+        </div>
+        <div class="feature-card fade-up">
+          <div class="feature-icon">🧠</div>
+          <h3>Marketing Intelligence</h3>
+          <p>Brand Trust Meter, Corporate DNA analysis, and provider intelligence for every lead.</p>
+        </div>
+        <div class="feature-card fade-up">
+          <div class="feature-icon">📋</div>
+          <h3>Agency Playbook</h3>
+          <p>Auto-generated campaign strategies based on your validated list quality and audience profile.</p>
+        </div>
+        <div class="feature-card fade-up">
+          <div class="feature-icon">💰</div>
+          <h3>ROI Calculator</h3>
+          <p>See exactly how much you save by cleaning your list. $0.75 per avoided bounce adds up fast.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== How It Works ======== -->
+  <section class="section" id="how-it-works" style="background: var(--color-bg-elevated);">
+    <div class="container text-center">
+      <span class="section-label">How It Works</span>
+      <h2 class="section-title">Three Steps to <span class="text-gradient">Clean Campaigns</span></h2>
+      <p class="section-subtitle">From dirty list to campaign-ready in minutes, not hours.</p>
+
+      <div class="steps">
+        <div class="step fade-up">
+          <div class="step-number">1</div>
+          <h3>Upload Your List</h3>
+          <p>Paste emails or upload a CSV. Bulk scan up to 200 addresses at once.</p>
+        </div>
+        <div class="step fade-up">
+          <div class="step-number">2</div>
+          <h3>Get Intelligence</h3>
+          <p>Each email is validated, graded, and enriched with deliverability and marketing data.</p>
+        </div>
+        <div class="step fade-up">
+          <div class="step-number">3</div>
+          <h3>Launch With Confidence</h3>
+          <p>Export your clean, graded list with an ROI report showing exactly what you saved.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== Intelligence Demo ======== -->
+  <section class="section demo-section" id="intelligence">
+    <div class="container">
+      <div class="text-center" style="margin-bottom: 48px;">
+        <span class="section-label">Intelligence Engine</span>
+        <h2 class="section-title">See What's Behind Every Email</h2>
+        <p class="section-subtitle">Deep analysis that turns a simple email into actionable intelligence.</p>
+      </div>
+
+      <div class="demo-container">
+        <div class="terminal fade-up">
+          <div class="terminal-header">
+            <span class="terminal-dot red"></span>
+            <span class="terminal-dot yellow"></span>
+            <span class="terminal-dot green"></span>
+            <span class="terminal-title">mailrambo — intelligence scan</span>
+          </div>
+          <div class="terminal-body">
+            <span class="terminal-line"><span class="terminal-prompt">$</span> <span class="terminal-command">mailrambo scan john@acmecorp.com</span></span>
+            <span class="terminal-line">&nbsp;</span>
+            <span class="terminal-line"><span class="terminal-accent">→ Validating email...</span></span>
+            <span class="terminal-line"><span class="terminal-output">  MX Record:   </span><span class="terminal-success">✓ Found (aspmx.l.google.com)</span></span>
+            <span class="terminal-line"><span class="terminal-output">  SMTP Check:  </span><span class="terminal-success">✓ Mailbox exists</span></span>
+            <span class="terminal-line"><span class="terminal-output">  Disposable:  </span><span class="terminal-success">✓ No</span></span>
+            <span class="terminal-line">&nbsp;</span>
+            <span class="terminal-line"><span class="terminal-accent">→ Running deliverability audit...</span></span>
+            <span class="terminal-line"><span class="terminal-output">  SPF:         </span><span class="terminal-success">✓ Pass</span></span>
+            <span class="terminal-line"><span class="terminal-output">  DMARC:       </span><span class="terminal-success">✓ Enforced (reject)</span></span>
+            <span class="terminal-line"><span class="terminal-output">  DKIM:        </span><span class="terminal-warning">⚠ Partial</span></span>
+            <span class="terminal-line">&nbsp;</span>
+            <span class="terminal-line"><span class="terminal-accent">→ Marketing intelligence...</span></span>
+            <span class="terminal-line"><span class="terminal-output">  Provider:    </span><span class="terminal-output">Google Workspace</span></span>
+            <span class="terminal-line"><span class="terminal-output">  Type:        </span><span class="terminal-success">Corporate</span></span>
+            <span class="terminal-line"><span class="terminal-output">  Brand Trust: </span><span class="terminal-success">██████████ 92/100</span></span>
+            <span class="terminal-line">&nbsp;</span>
+            <span class="terminal-line"><span class="terminal-success">✓ Lead Grade: A  |  Campaign Ready</span></span>
+          </div>
+        </div>
+
+        <ul class="demo-checklist fade-up">
+          <li>
+            <span class="check-icon">✓</span>
+            <span><strong>Real-time MX & SMTP</strong> — verify the mailbox actually exists, not just the format</span>
+          </li>
+          <li>
+            <span class="check-icon">✓</span>
+            <span><strong>SPF / DMARC / DKIM</strong> — full authentication audit so you know emails will land</span>
+          </li>
+          <li>
+            <span class="check-icon">✓</span>
+            <span><strong>Brand Trust Meter</strong> — score domain reputation from 0-100 for targeting priority</span>
+          </li>
+          <li>
+            <span class="check-icon">✓</span>
+            <span><strong>Corporate DNA</strong> — detect if it's corporate, personal, or disposable instantly</span>
+          </li>
+          <li>
+            <span class="check-icon">✓</span>
+            <span><strong>Provider Intelligence</strong> — know if they're on Gmail, Outlook, custom, or a catch-all</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== Lead Grading ======== -->
+  <section class="section grading-section" id="grading">
+    <div class="container text-center">
+      <span class="section-label">Lead Grading</span>
+      <h2 class="section-title">Every Lead Gets a <span class="text-gradient">Grade</span></h2>
+      <p class="section-subtitle">Prioritize your best leads. Drop the dead weight before it costs you.</p>
+
+      <div class="grades-container fade-up">
+        <div class="grade-chip grade-a">
+          <span class="grade-letter">A</span>
+          <span class="grade-label">Excellent</span>
+        </div>
+        <div class="grade-chip grade-b">
+          <span class="grade-letter">B</span>
+          <span class="grade-label">Good</span>
+        </div>
+        <div class="grade-chip grade-c">
+          <span class="grade-letter">C</span>
+          <span class="grade-label">Moderate</span>
+        </div>
+        <div class="grade-chip grade-d">
+          <span class="grade-letter">D</span>
+          <span class="grade-label">Risky</span>
+        </div>
+        <div class="grade-chip grade-f">
+          <span class="grade-letter">F</span>
+          <span class="grade-label">Reject</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== ROI ======== -->
+  <section class="section" id="roi" style="background: var(--color-bg-elevated);">
+    <div class="container text-center">
+      <span class="section-label">ROI Impact</span>
+      <h2 class="section-title">The Math Speaks for Itself</h2>
+      <p class="section-subtitle">Every cleaned email saves money. Every graded lead saves time.</p>
+
+      <div class="roi-grid">
+        <div class="roi-card fade-up">
+          <div class="roi-value">$0.75</div>
+          <div class="roi-label">Saved per avoided bounce</div>
+        </div>
+        <div class="roi-card fade-up">
+          <div class="roi-value">30%</div>
+          <div class="roi-label">Avg. invalid emails in unverified lists</div>
+        </div>
+        <div class="roi-card fade-up">
+          <div class="roi-value">5×</div>
+          <div class="roi-label">Better deliverability with clean lists</div>
+        </div>
+        <div class="roi-card fade-up">
+          <div class="roi-value">2 min</div>
+          <div class="roi-label">To scan & grade 200 emails</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== Waitlist CTA ======== -->
+  <section class="section waitlist-section" id="waitlist">
+    <div class="container">
+      <div class="waitlist-box">
+        <span class="section-label">Early Access</span>
+        <h2 class="section-title">Get In Before Launch</h2>
+        <p class="section-subtitle" style="margin-bottom: 16px;">
+          Join the waitlist and be first to protect your campaigns with MailRambo.
+        </p>
+
+        <form id="waitlist-form" class="waitlist-form">
+          <input
+            type="email"
+            class="waitlist-input"
+            placeholder="you@agency.com"
+            required
+            autocomplete="email"
+          >
+          <button type="submit" class="waitlist-btn">Join Waitlist</button>
+        </form>
+        <div id="waitlist-message" class="waitlist-message"></div>
+        <p class="waitlist-note">No spam, ever. We'll only email you when MailRambo is ready.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== Footer ======== -->
+  <footer class="footer">
+    <div class="container">
+      <span class="footer-text">© 2026 MailRambo. Deliverability Intelligence Engine.</span>
+      <ul class="footer-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#roi">ROI</a></li>
+        <li><a href="#waitlist">Join Waitlist</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- App JS -->
+  <script src="js/main.js"></script>
+</body>
+</html>
